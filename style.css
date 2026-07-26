@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+.nav{
+    position:sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    height: 70px;
+    width: 100%;
+}
+.nav a{
+ font-size: 14px;
+   text-decoration: none;
+   cursor: pointer;
+   color: rgb(75, 73, 73);
+}
+.nav>i{
+    font-size: 20px;
+     color: rgb(75, 73, 73);
+}
+.first-section{
+   
+   width: 100%;
+   height: 630px;
+   background:url(https://www.apple.com/v/home/images/iphone-family/a/hero_iphone_family__be5jkzxszb1e_large.jpg);
+   background-position: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   text-align: center;
+  
+}
+.first-section h1{
+    padding-top: 60px;
+    font-size: 60px;
+    font-weight: 100px;
+}
+.first-section p{
+    font-size: 35px;
+    font-weight: 100;
+}
+.first-section button{
+    margin-top: 20px;
+    padding: 15px 30px;
+    margin-right: 20px;
+    border-radius: 35px;
+    font-size: 18px;
+   
+}
+.learn{
+    background-color: rgb(102, 124, 248);
+    color: white;
+    border: none;
+}
+.shop{
+    background-color: white;
+    border: 1px solid rgb(102, 124, 248) ;
+    color: rgb(102, 124, 248);
+}
+.second-section{
+    
+   width: 100%;
+   height: 630px;
+   background:url(https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_large.jpg);
+   background-position: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   text-align: center;
+
+}
+.second-section h1{
+    padding-top: 60px;
+    font-size: 60px;
+    font-weight: 100px;
+}
+.second-section button{
+    margin-top: 20px;
+    padding: 15px 30px;
+    margin-right: 20px;
+    border-radius: 35px;
+    font-size: 18px;
+   
+}
+.second-section p{
+    font-size: 35px;
+    font-weight: 100;
+}
+.ist-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+    margin-top: 15px;
+    text-align: center;
+}
+.one{
+    width: 1300px;
+    height: 600px;
+     background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ48hsI8LCv7wA6qDBVdZBeNbInXLvJw2uPXaVEBJgs_g&s=10);
+     background-size: cover;
+     background-repeat: no-repeat;
+}
+.third{
+      width: 1300px;
+    height: 600px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2RZJYJOzPyITPXg_oApE2uOVIMtOFXRe5nwyMrgHNIg&s=10);
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+}
+.two{
+    width: 100%;
+    height: 600px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsthQsnPU6yjwM4PLL1U9oXmady4g9vk_Z9IB2A5rZEg&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.ist-flex h1{
+    margin-top: 50px;
+    font-size: 45px;
+    font-weight: 500;
+}
+.ist-flex p{
+    margin-top: 5px;
+    font-size: 30px;
+}
+.ist-flex button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    margin-right: 20px;
+    border-radius: 35px;
+    font-size: 16px;  
+}
+.ist-flex .shop{
+    background-color: transparent;
+}
+.air{
+   color: rgb(102, 124, 248);
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.ist-flex .two{
+    color: white;
+}
+
+.apple h1{
+   vertical-align: bottom;
+}
+.forth{
+    width: 100%;
+    height: 600px;
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOjUUoaNFqcU6lb9VLvRgxgoMZknrZ63J8Ta8Uj73pmQ&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    color: white;
+}
+.para{
+    font-size: 16px;
+    text-align: center;
+    width: 400px;
+    margin-left: 25%;
+}
